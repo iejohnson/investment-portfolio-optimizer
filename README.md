@@ -1,4 +1,5 @@
 # Portfolio Optimizer
+Author: Isabella Johnson
 
 A Python program that splits a budget across 20 stocks and ETFs to get the
 highest return or the lowest risk, while following limits on each asset and sector.
